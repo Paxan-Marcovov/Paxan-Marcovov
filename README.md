@@ -1,4 +1,4 @@
-<img src="img/header.png" width="100%" alt="Paxan Marcovov. Программы и боты для Telegram, TikTok и YouTube">
+<img src="img/header.svg" width="100%" alt="Paxan Marcovov. Программы и боты для Telegram, TikTok и YouTube">
 
 Делаю программы для того, что надоело делать руками. Все бесплатные, код открыт.
 
