@@ -51,6 +51,15 @@
 <a href="https://github.com/Paxan-Marcovov/tg-folder-links-bot#readme">Поставить на свой сервер</a>
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+<a href="https://github.com/Paxan-Marcovov/video-finder"><img src="img/video.png" width="100%" alt="Программа проверяет ролики с YouTube"></a>
+<h3><a href="https://github.com/Paxan-Marcovov/video-finder">Поиск видео</a></h3>
+Ищет на YouTube ролики для вертикальных видео с двумя половинами экрана, проверяет их и отдаёт список ссылок.
+<br><br>
+<a href="https://github.com/Paxan-Marcovov/video-finder/releases/latest">Скачать для Windows</a>
+</td>
+</tr>
 </table>
 
 Ещё есть [бот для Playerok](https://github.com/Paxan-Marcovov/playerok-gram-wallet-bot): сам продаёт активацию Telegram-кошелька и закрывает заказ.
